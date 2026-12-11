@@ -1,0 +1,16 @@
+@media (max-width:991.98px) {
+    .sidebar-btn{
+        display: block;
+    }
+    .sidebar-toggle-2{
+        display: none;
+    }
+}
+
+@media (max-width:767.98px) {
+   
+}
+
+@media (max-width:575.98px) {
+    
+}
